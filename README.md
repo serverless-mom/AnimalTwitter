@@ -1,4 +1,4 @@
-# X Clone
+# Animal Twitter
 
 A Node.js social media application that replicates the core posting functionality of X.com (formerly Twitter) with admin authentication and management features.
 
